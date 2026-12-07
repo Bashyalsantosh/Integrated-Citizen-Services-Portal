@@ -1,0 +1,4 @@
+curl.exe http://localhost:8080/
+curl.exe http://localhost:8080/api/v1/health/live
+curl.exe http://localhost:8080/api/v1/health/ready
+curl.exe -X POST http://localhost:8080/mock/nid/verify -H "Content-Type: application/json" -d "{\"nid\":\"MOCK-NID-0001\"}"
