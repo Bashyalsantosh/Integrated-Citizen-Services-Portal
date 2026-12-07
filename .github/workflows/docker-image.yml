@@ -1,0 +1,2 @@
+docker compose build backend
+docker compose run --rm backend python -c "import secrets;print(secrets.token_urlsafe(48))"
